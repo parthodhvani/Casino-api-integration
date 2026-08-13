@@ -1,0 +1,21 @@
+name: Deploy WordPress to XAMPP Staging
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+
+    steps:
+      - name: Update staging site
+        run: |
+          cd /opt/lampp/htdocs/Casino-api-integration
+          git fetch origin master
+          git reset --hard origin/master
+
+      - name: Deployment complete
+        run: |
+          echo "Staging deployment completed successfully!"
