@@ -1,0 +1,126 @@
+/*
+ * Google Drive Upload — simple, framework-free styles.
+ * Styles the email form, the upload modal, buttons and messages.
+ */
+
+.gdu-container {
+	max-width: 420px;
+	margin: 1em 0;
+	font-family: inherit;
+}
+
+.gdu-container label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.gdu-container input[type="email"],
+.gdu-container input[type="file"] {
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+	padding: 10px 12px;
+	margin-bottom: 12px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 15px;
+}
+
+.gdu-container button {
+	display: inline-block;
+	padding: 10px 18px;
+	border: none;
+	border-radius: 6px;
+	background: #1a73e8;
+	color: #fff;
+	font-size: 15px;
+	cursor: pointer;
+}
+
+.gdu-container button:hover {
+	background: #1666c9;
+}
+
+.gdu-container button:disabled {
+	background: #9bbef0;
+	cursor: not-allowed;
+}
+
+/* Status / error / success messages. */
+.gdu-message,
+.gdu-upload-message {
+	margin-top: 12px;
+	font-size: 14px;
+	min-height: 1em;
+}
+
+.gdu-error {
+	color: #b32d2e;
+}
+
+.gdu-success {
+	color: #0a7d28;
+}
+
+.gdu-loading {
+	color: #555;
+}
+
+/* Modal overlay. */
+.gdu-modal {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+	z-index: 99999;
+}
+
+.gdu-modal[hidden] {
+	display: none;
+}
+
+/* Modal box. */
+.gdu-modal-content {
+	position: relative;
+	background: #fff;
+	width: 100%;
+	max-width: 420px;
+	padding: 24px;
+	border-radius: 10px;
+	box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+	box-sizing: border-box;
+}
+
+.gdu-modal-content h3 {
+	margin-top: 0;
+	margin-bottom: 16px;
+}
+
+/* Close button. */
+.gdu-close {
+	position: absolute;
+	top: 8px;
+	right: 10px;
+	background: transparent !important;
+	color: #555 !important;
+	font-size: 26px;
+	line-height: 1;
+	padding: 4px 8px !important;
+	cursor: pointer;
+}
+
+.gdu-close:hover {
+	color: #000 !important;
+}
+
+/* Make the modal comfortable on small screens. */
+@media (max-width: 480px) {
+	.gdu-modal-content {
+		max-width: 100%;
+		padding: 18px;
+	}
+}
